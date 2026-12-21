@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes Parcelles — Assistance</title>
+<meta name="claude:search" content="Page d'assistance de l'application Mes Parcelles, de gestion de parcelles agricoles sur iPhone, iPad et Mac. Contact par e-mail et questions fréquentes en accordéon : import PAC, synchronisation iCloud, identifiants satellite Copernicus, clé Pl@ntNet, cadastre et fermages, suppression des données.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a12);--ink:light-dark(#1b1f1c,#e8efe9);--doux:light-dark(#4d5a50,#a9b8ac);--vert:#256230;--jaune:#ffeb3b;--trait:light-dark(#dfe6e0,#24352a);--carte:light-dark(#f4f8f4,#16261b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Fira Sans",system-ui,-apple-system,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+h2{font-size:22px;line-height:1.25;margin:40px 0 12px}
+p,li{max-width:68ch}
+a{color:light-dark(#1e6b2c,#8fd19e)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--vert);color:#fff;padding:40px 20px 36px}
+header div{max-width:760px;margin:0 auto}
+header h1{font-size:clamp(32px,6vw,48px);line-height:1.05;font-weight:800;margin:0 0 12px}
+header p{margin:0;color:#e3efe5;max-width:60ch}
+.contact{border-left:6px solid var(--jaune);background:var(--carte);padding:18px 20px;border-radius:4px}
+.contact strong{display:block;font-size:19px;margin-bottom:4px}
+.contact .adresse{font-size:20px;font-weight:600}
+</style>
+<header><div>
+<h1>Assistance</h1>
+<p>Mes Parcelles : parcelles, interventions, registre phyto, météo, satellite et fermages, sur iPhone, iPad et Mac.</p>
+</div></header>
+
+<main>
+<div class="contact">
+<strong>Une question, un problème, une idée ?</strong>
+Écrivez-moi, je réponds en général sous quelques jours :<br>
+<a class="adresse" href="mailto:fabienforton@icloud.com?subject=Mes%20Parcelles">fabienforton@icloud.com</a><br>
+<span style="color:var(--doux);font-size:15px">Précisez votre appareil, la version de l'application et, si possible, joignez une capture d'écran.</span>
+</div>
+
+<style>
+details{border-bottom:1px solid var(--trait)}
+summary{cursor:pointer;list-style:none;padding:14px 32px 14px 0;font-weight:600;position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:24px;color:var(--vert);font-weight:400}
+details[open] summary::after{content:"–"}
+summary:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
+details div{padding:0 0 16px}
+details div p:first-child{margin-top:0}
+</style>
+
+<h2>Bien démarrer</h2>
+<details><summary>Comment importer mes parcelles depuis ma déclaration PAC ?</summary><div>
+<p>Sur Telepac, téléchargez le fichier XML de votre déclaration. Dans l'application, ouvrez Outils > Import PAC et choisissez ce fichier. Vos îlots sont créés avec leur contour et leur surface. Si vous gérez plusieurs exploitations, chaque import est rangé dans l'exploitation correspondant au numéro PACAGE.</p>
+<p>Vous pouvez aussi dessiner une parcelle à la main sur la carte, avec le bouton « + ».</p>
+</div></details>
+<details><summary>Comment retrouver mes données sur mon iPad ou mon Mac ?</summary><div>
+<p>Connectez vos appareils au même compte Apple et laissez iCloud activé pour Mes Parcelles (Réglages > [votre nom] > iCloud). La synchronisation se fait automatiquement ; la première fois, elle peut prendre quelques minutes.</p>
+</div></details>
+<details><summary>Puis-je utiliser l'application sans réseau, au champ ?</summary><div>
+<p>Oui. Parcelles, interventions et fiches restent disponibles hors connexion, et vos saisies sont synchronisées au retour du réseau. Les fonctions qui interrogent un service en ligne (météo, satellite, cadastre, radar) ont besoin du réseau ; la dernière météo reçue reste affichée.</p>
+</div></details>
+
+<h2>Satellite et identification des plantes</h2>
+<details><summary>Comment activer la vigueur satellite et le radar Sentinel-1 ?</summary><div>
+<p>Ces fonctions utilisent les images gratuites du programme européen Copernicus, avec votre propre compte :</p>
+<ol>
+<li>Créez un compte gratuit sur <a href="https://dataspace.copernicus.eu">dataspace.copernicus.eu</a>.</li>
+<li>Dans le tableau de bord Sentinel Hub de ce site, ouvrez les paramètres de votre compte et créez un « client OAuth ».</li>
+<li>Copiez l'identifiant (client ID) et le secret, puis collez-les dans Mes Parcelles > Outils > Réglages.</li>
+</ol>
+<p>Ils sont enregistrés dans le trousseau sécurisé de votre appareil. Votre compte Copernicus dispose d'un quota gratuit, largement suffisant pour une exploitation.</p>
+</div></details>
+<details><summary>Comment activer l'identification des plantes ?</summary><div>
+<p>Créez un compte gratuit sur <a href="https://my.plantnet.org">my.plantnet.org</a>, générez une clé d'API et collez-la dans Outils > Réglages.</p>
+</div></details>
+<details><summary>Pourquoi la vigueur n'est-elle pas à jour ?</summary><div>
+<p>Le satellite optique Sentinel-2 ne voit pas à travers les nuages : une image n'est retenue que si la parcelle est bien dégagée. Outils > Passages satellite indique le prochain passage et le risque de nuages. Pendant les périodes couvertes, le radar Sentinel-1 prend le relais.</p>
+</div></details>
+
+<h2>Foncier et fermages</h2>
+<details><summary>Comment rattacher mes parcelles cadastrales à leurs propriétaires ?</summary><div>
+<p>Ouvrez Outils > Foncier, onglet Cadastre : l'application retrouve les parcelles cadastrales situées sous vos îlots. En mode Carte, activez « Attribuer d'un toucher », choisissez un propriétaire en bas, puis touchez ses parcelles.</p>
+</div></details>
+<details><summary>Comment est calculé le fermage ?</summary><div>
+<p>Selon la méthode choisie dans le bail : forfait, montant à l'hectare indexé chaque année sur l'indice national des fermages, ou nombre de quintaux à l'hectare multiplié par le prix du quintal fixé pour l'année, auxquels peuvent s'ajouter des taxes à l'hectare. Les montants sont donnés à titre indicatif : référez-vous toujours à votre bail et à l'arrêté préfectoral de votre département.</p>
+</div></details>
+
+<h2>Réglementation</h2>
+<details><summary>Le catalogue des produits phytosanitaires est-il à jour ?</summary><div>
+<p>Il provient de la base publique E-Phy, publiée sur data.gouv.fr, et se met à jour automatiquement. Il reste une aide : vérifiez toujours l'étiquette du produit et la réglementation en vigueur avant tout traitement.</p>
+</div></details>
+<details><summary>Mes Parcelles remplace-t-elle ma déclaration PAC ?</summary><div>
+<p>Non. Mes Parcelles est une application indépendante, qui n'est affiliée ni à l'administration ni à Telepac. Vos déclarations officielles se font toujours sur les sites de l'administration.</p>
+</div></details>
+
+<h2>Données et confidentialité</h2>
+<details><summary>Qui a accès à mes données ?</summary><div>
+<p>Vous seul. Elles restent sur vos appareils et dans votre iCloud privé ; le développeur n'y a pas accès. Le détail figure dans la <a href="confidentialite.html">politique de confidentialité</a>.</p>
+</div></details>
+<details><summary>Comment récupérer un élément supprimé par erreur ?</summary><div>
+<p>Ouvrez Outils > Corbeille : les parcelles, interventions, baux et propriétaires supprimés peuvent y être restaurés. Outils > Historique liste les dernières modifications.</p>
+</div></details>
+<details><summary>Comment effacer toutes mes données ?</summary><div>
+<p>Supprimez l'application de vos appareils, puis ses données iCloud dans Réglages > [votre nom] > iCloud > Gérer le stockage.</p>
+</div></details>
+
+<h2>Signaler un problème</h2>
+<p>Écrivez à <a href="mailto:fabienforton@icloud.com?subject=Mes%20Parcelles%20-%20probl%C3%A8me">fabienforton@icloud.com</a> en décrivant ce que vous faisiez, ce qui s'est passé et ce que vous attendiez. La version de l'application et celle d'iOS aident beaucoup.</p>
+<p style="color:var(--doux);font-size:15px;margin-top:40px"><a href="confidentialite.html">Politique de confidentialité</a> · © 2026 Mes Parcelles</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes Parcelles — Votre exploitation dans la poche</title>
+<meta name="claude:search" content="Page de présentation de l'application Mes Parcelles pour iPhone, iPad et Mac, destinée aux agriculteurs. Grand bandeau vert avec une vue aérienne de champs et une parcelle surlignée, puis les fonctions : carte et import PAC, interventions et registre phyto, météo, satellite, foncier et fermages. Site vitrine d'application mobile.">
+<meta name="description" content="Parcelles, interventions, registre phyto, météo, satellite et fermages : toute votre exploitation dans votre iPhone, votre iPad et votre Mac.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a12);--ink:light-dark(#1b1f1c,#e8efe9);--doux:light-dark(#4d5a50,#a9b8ac);--vert:#256230;--vert2:light-dark(#2e7d32,#8fd19e);--jaune:#ffeb3b;--trait:light-dark(#dfe6e0,#24352a);--carte:light-dark(#f4f8f4,#16261b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Fira Sans",system-ui,-apple-system,sans-serif;overflow-x:clip}
+.l{max-width:1180px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 12px;font-weight:800}
+a{color:var(--vert2)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.haut{background:var(--vert);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding:18px 0}
+nav b{font-size:20px;margin-right:auto}
+nav a{color:#e3efe5;text-decoration:none;font-size:16px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;padding:24px 0 56px}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.02;margin:0 0 18px;font-weight:800}
+.hero p{font-size:20px;color:#e3efe5;margin:0 0 26px;max-width:34ch}
+.bouton{display:inline-block;background:var(--jaune);color:#1b1f1c;font-weight:800;padding:14px 26px;border-radius:999px;text-decoration:none;font-size:18px}
+.bouton:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hero small{display:block;margin-top:12px;color:#cfe3d3;font-size:14px}
+.hero img{width:100%;height:auto;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.35);display:block}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:28px}}
+</style>
+<div class="haut"><div class="l">
+<nav><b>Mes Parcelles</b><a href="#fonctions">Fonctions</a><a href="assistance.html">Assistance</a><a href="confidentialite.html">Confidentialité</a></nav>
+<section class="hero">
+<div>
+<h1>Votre exploitation dans la poche</h1>
+<p>Parcelles, interventions, registre phyto, météo, satellite et fermages, au même endroit. Sur iPhone, iPad et Mac, au bureau comme au bout du champ.</p>
+<a class="bouton" href="#telecharger">Bientôt sur l'App Store</a>
+<small>Conçue par un agriculteur, pour les agriculteurs.</small>
+</div>
+<img src="visuel.jpg" alt="Vue aérienne de champs avec une parcelle surlignée en jaune et sa fiche : Grand Champ, blé tendre, 12,4 ha, désherbage il y a 3 jours." width="1400" height="1200">
+</section>
+</div></div>
+
+<style>
+.fonctions{padding:64px 0 24px}
+.fonctions>.l>p{color:var(--doux);max-width:60ch;margin:0 0 32px}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.f{background:var(--carte);border-radius:18px;padding:24px}
+.f h3{margin:0 0 8px;font-size:21px;line-height:1.2;display:flex;gap:10px;align-items:center}
+.f h3 svg{flex:none;width:28px;height:28px}
+.f ul{margin:0;padding-left:20px}
+.f li{margin:4px 0}
+</style>
+<section class="fonctions" id="fonctions"><div class="l">
+<h2>Tout ce qu'il faut, sans papier ni tableur</h2>
+<p>Une application pensée pour la réalité du terrain : de gros boutons, des saisies rapides, et vos données qui restent chez vous.</p>
+<div class="grille" id="grille"></div>
+</div></section>
+
+<style>
+.promesse{padding:48px 0}
+.bloc{background:var(--vert);color:#fff;border-radius:24px;padding:36px clamp(20px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.bloc h2{color:#fff}
+.bloc p{color:#e3efe5;margin:0}
+.bloc ul{margin:0;padding:0;list-style:none}
+.bloc li{padding:10px 0 10px 34px;position:relative;border-bottom:1px solid rgba(255,255,255,.15)}
+.bloc li::before{content:"";position:absolute;left:0;top:15px;width:18px;height:18px;border-radius:50%;background:var(--jaune)}
+@media(max-width:800px){.bloc{grid-template-columns:1fr}}
+</style>
+<section class="promesse"><div class="l"><div class="bloc">
+<div>
+<h2>Vos données restent les vôtres</h2>
+<p>Pas de compte à créer, pas de publicité, pas de pistage. Tout est enregistré sur vos appareils et, si vous le souhaitez, dans votre iCloud privé.</p>
+</div>
+<ul>
+<li>Synchronisation entre iPhone, iPad et Mac</li>
+<li>Utilisable hors réseau, au champ</li>
+<li>Identifiants satellite rangés dans le trousseau de l'appareil</li>
+<li>Corbeille et historique pour ne rien perdre</li>
+</ul>
+</div></div></section>
+
+<style>
+.fin{padding:32px 0 64px;text-align:center}
+.fin p{color:var(--doux);max-width:56ch;margin:0 auto 22px}
+.fin .bouton{background:var(--vert);color:#fff}
+footer{border-top:1px solid var(--trait);padding:24px 0 40px;color:var(--doux);font-size:15px}
+footer .l{display:flex;flex-wrap:wrap;gap:8px 24px}
+footer span{margin-right:auto}
+</style>
+<section class="fin" id="telecharger"><div class="l">
+<h2>Bientôt disponible</h2>
+<p>Mes Parcelles arrive sur l'App Store pour iPhone, iPad et Mac. Une question ou une idée de fonction ? Écrivez-moi : fabienforton@icloud.com</p>
+<a class="bouton" href="mailto:fabienforton@icloud.com?subject=Mes%20Parcelles">Me contacter</a>
+</div></section>
+<footer><div class="l">
+<span>© 2026 Mes Parcelles · Application indépendante, non affiliée à l'administration ni à Telepac.</span>
+<a href="assistance.html">Assistance</a>
+<a href="confidentialite.html">Confidentialité</a>
+</div></footer>
+
+<script>
+{
+const ic={
+carte:'<path d="M4 7l7-3 6 3 7-3v17l-7 3-6-3-7 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 4v17M17 7v17" stroke="currentColor" stroke-width="2"/>',
+phyto:'<path d="M7 3h10v4l2 3v12H5V10l2-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 14h6M12 11v6" stroke="currentColor" stroke-width="2"/>',
+meteo:'<path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 11 3.5 3.5 0 0 1 19 18z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 21l1-2M13 21l1-2" stroke="currentColor" stroke-width="2"/>',
+sat:'<rect x="9" y="9" width="6" height="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 3l5 5M16 16l5 5M3 9l3-3 3 3M15 21l3-3 3 3" fill="none" stroke="currentColor" stroke-width="2"/>',
+foncier:'<path d="M3 21V9l9-6 9 6v12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 21v-6h6v6" fill="none" stroke="currentColor" stroke-width="2"/>',
+terrain:'<circle cx="12" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 8h3l2-3h6l2 3h3v12H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>'
+};
+const F=[
+['carte','Parcelles et carte',['Import de votre déclaration PAC en un geste','Info-bulle par parcelle, accès direct à la fiche','Plusieurs exploitations, regroupement par commune','Export des contours (KML, GeoJSON, shapefile)']],
+['phyto','Interventions et registre',['Saisie détaillée par type d\'intervention','Catalogue E-Phy des produits autorisés, mis à jour seul','Registre phytosanitaire et bilan de campagne en PDF','Mode cabine à gros boutons et saisie avec Siri']],
+['meteo','Météo et décision',['Créneaux de traitement et alertes gel','Radar de pluie et pluie des deux heures à venir','Pluviomètre, bilan hydrique et irrigation','« Ma journée » : tout le jour sur un écran']],
+['sat','Satellite',['Vigueur des cultures (Sentinel-2) et film de la saison','Radar Sentinel-1 : humidité du sol, même sous les nuages','Récoltes et labours repérés automatiquement','Photos aériennes IGN depuis 1950, relief en 3D']],
+['foncier','Foncier et fermages',['Parcelles cadastrales retrouvées sous vos îlots','Propriétaire attribué d\'un toucher sur la carte','Baux, échéances et rappels de congé','Fermage indexé ou en quintaux, quittances en PDF']],
+['terrain','Au champ',['Tour de plaine géolocalisé avec photos','Identification des plantes avec Pl@ntNet','Couleur du sol et comptage des levées en photo','Les parcelles vous reconnaissent à votre arrivée']]
+];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('grille').innerHTML=F.map(([i,t,l])=>`<div class="f"><h3><svg viewBox="0 0 24 24" aria-hidden="true" style="color:var(--vert2)">${ic[i]}</svg>${esc(t)}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+}
+</script>
+</body>
+</html>
