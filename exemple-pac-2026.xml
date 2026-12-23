@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Déclaration PAC FICTIVE, au format de l'export XML Telepac, pour essayer AgriCompagnon. Aucune donnée réelle. -->
+<producteur xmlns:gml="http://www.opengis.net/gml" numero-pacage="000000000" campagne="2026">
+ <ilots>
+  <ilot numero-ilot="1" numero-ilot-reference="EXEMPLE-1">
+   <commune>28000</commune>
+   <parcelles>
+    <parcelle>
+     <descriptif-parcelle numero-parcelle="1">
+      <culture-principale><code-culture>BTH</code-culture><precision></precision></culture-principale>
+      <surface-admissible>1092.00</surface-admissible>
+     </descriptif-parcelle>
+     <geometrie><gml:Polygon><gml:outerBoundaryIs><gml:LinearRing><gml:coordinates>591810.14,6797842.04 592226.05,6797900.49 592189.86,6798157.96 591773.95,6798099.51 591810.14,6797842.04</gml:coordinates></gml:LinearRing></gml:outerBoundaryIs></gml:Polygon></geometrie>
+    </parcelle>
+    <parcelle>
+     <descriptif-parcelle numero-parcelle="2">
+      <culture-principale><code-culture>CZH</code-culture><precision></precision></culture-principale>
+      <surface-admissible>840.00</surface-admissible>
+     </descriptif-parcelle>
+     <geometrie><gml:Polygon><gml:outerBoundaryIs><gml:LinearRing><gml:coordinates>591805.96,6798201.75 592221.87,6798260.20 592194.04,6798458.25 591778.13,6798399.80 591805.96,6798201.75</gml:coordinates></gml:LinearRing></gml:outerBoundaryIs></gml:Polygon></geometrie>
+    </parcelle>
+   </parcelles>
+  </ilot>
+  <ilot numero-ilot="2" numero-ilot-reference="EXEMPLE-2">
+   <commune>28000</commune>
+   <parcelles>
+    <parcelle>
+     <descriptif-parcelle numero-parcelle="1">
+      <culture-principale><code-culture>MIS</code-culture><precision></precision></culture-principale>
+      <surface-admissible>1140.00</surface-admissible>
+     </descriptif-parcelle>
+     <geometrie><gml:Polygon><gml:outerBoundaryIs><gml:LinearRing><gml:coordinates>592454.01,6797883.80 592752.87,6797857.65 592785.99,6798236.20 592487.13,6798262.35 592454.01,6797883.80</gml:coordinates></gml:LinearRing></gml:outerBoundaryIs></gml:Polygon></geometrie>
+    </parcelle>
+   </parcelles>
+  </ilot>
+  <ilot numero-ilot="3" numero-ilot-reference="EXEMPLE-3">
+   <commune>28000</commune>
+   <parcelles>
+    <parcelle>
+     <descriptif-parcelle numero-parcelle="1">
+      <culture-principale><code-culture>PTR</code-culture><precision></precision></culture-principale>
+      <surface-admissible>672.00</surface-admissible>
+     </descriptif-parcelle>
+     <geometrie><gml:Polygon><gml:outerBoundaryIs><gml:LinearRing><gml:coordinates>591335.83,6797967.85 591606.29,6798040.32 591544.17,6798272.15 591273.71,6798199.68 591335.83,6797967.85</gml:coordinates></gml:LinearRing></gml:outerBoundaryIs></gml:Polygon></geometrie>
+    </parcelle>
+   </parcelles>
+  </ilot>
+ </ilots>
+</producteur>
